@@ -288,79 +288,93 @@ div[style*="146, 164, 166"]:hover,
     border-color: #d4af37 !important;
     color: #ffffff !important;
 }
+
 /* 1. ПОЛОСКИ ПРОГРЕССА (Energy, Hunger, EXP, IMP и Progress) — оливково-золотистый градиент */
 .progress-bar {
-  background: linear-gradient(90deg, #556b2f 0%, #8f9e45 60%, #c5b358 100%) !important;
-  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.2) !important;
+    background: linear-gradient(90deg, #556b2f 0%, #8f9e45 60%, #c5b358 100%) !important;
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.2) !important;
 }
 
 /* Текст поверх полосок прогресса */
 .progress div {
-  color: #fdf8e8 !important;
-  text-shadow: 0 1px 3px #000000 !important;
-  font-weight: bold;
+    color: #fdf8e8 !important;
+    text-shadow: 0 1px 3px #000000 !important;
+    font-weight: bold;
 }
 
 /* 2. ПОЛЕ ВВОДА КОММЕНТАРИЯ (вместо белого — тёмно-лесной с золотистым текстом) */
-input[type="text"], input[type="password"], textarea, select, .form-control {
-  background: rgba(18, 24, 16, 0.92) !important;
-  border: 1px solid #8f9e45 !important;
-  color: #e6eab8 !important; /* Светло-зелёно-жёлтый текст */
-  border-radius: 5px !important;
+input[type="text"],
+input[type="password"],
+textarea,
+select,
+.form-control {
+    background: rgba(18, 24, 16, 0.92) !important;
+    border: 1px solid #8f9e45 !important;
+    color: #e6eab8 !important;
+    /* Светло-зелёно-жёлтый текст */
+    border-radius: 5px !important;
 }
 
-input[type="text"]::placeholder, textarea::placeholder {
-  color: #9ba870 !important;
+input[type="text"]::placeholder,
+textarea::placeholder {
+    color: #9ba870 !important;
 }
 
 /* 3. СКРОЛЛБАР (полоса прокрутки в чате, комментариях и самой странице) */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+    width: 8px;
+    height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #121712;
-  border-radius: 4px;
+    background: #121712;
+    border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #6b8036, #b89f48);
-  border-radius: 4px;
-  border: 1px solid #2b2118;
+    background: linear-gradient(180deg, #6b8036, #b89f48);
+    border-radius: 4px;
+    border: 1px solid #2b2118;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #d4af37;
+    background: #d4af37;
 }
 
 /* 4. ФОН ПОД АВАТАРКАМИ В КОММЕНТАРИЯХ (убираем белые квадраты) */
-.comment img, .chatContainer img {
-  background: rgba(25, 32, 22, 0.85) !important;
-  border: 1px solid #6b8036 !important;
-  border-radius: 6px !important;
+.comment img,
+.chatContainer img {
+    background: rgba(25, 32, 22, 0.85) !important;
+    border: 1px solid #6b8036 !important;
+    border-radius: 6px !important;
 }
+
 /* 1. ПЕРЕКРАШИВАЕМ ВСЕ ВАРИАНТЫ ПОЛОСОК ПРОГРЕССА (Energy, Hunger, EXP, IMP, Progress) */
 .progress-bar,
 .progress-bar-success,
 .progress-bar-warning,
 .progress-bar-danger,
 .progress-bar-info {
-  background: linear-gradient(90deg, #556b2f 0%, #9ab046 60%, #d4c359 100%) !important;
-  background-color: #8f9e45 !important;
-  box-shadow: none !important;
+    background: linear-gradient(90deg, #556b2f 0%, #9ab046 60%, #d4c359 100%) !important;
+    background-color: #8f9e45 !important;
+    box-shadow: none !important;
 }
 
 /* 2. ПЕРЕКРАШИВАЕМ ПОЛЕ ВВОДА КОММЕНТАРИЯ (по точному ID и типу) */
-#comment, input#comment, input[name="comment"], .commentBox input[type="text"] {
-  background: rgba(18, 24, 16, 0.95) !important;
-  background-color: #141a12 !important;
-  border: 1px solid #9ab046 !important;
-  color: #e6eab8 !important;
+#comment,
+input#comment,
+input[name="comment"],
+.commentBox input[type="text"] {
+    background: rgba(18, 24, 16, 0.95) !important;
+    background-color: #141a12 !important;
+    border: 1px solid #9ab046 !important;
+    color: #e6eab8 !important;
 }
 
 /* 3. МЕНЯЕМ ВСТРОЕННЫЙ СКРОЛЛБАР В ОКНЕ КОММЕНТАРИЕВ (работает во всех браузерах) */
-#commentBox, .commentBox, div[style*="overflow"] {
-  scrollbar-width: thin !important;
-  scrollbar-color: #9ab046 #121712 !important;
+#commentBox,
+.commentBox,
+div[style*="overflow"] {
+    scrollbar-width: thin !important;
+    scrollbar-color: #9ab046 #121712 !important;
 }
