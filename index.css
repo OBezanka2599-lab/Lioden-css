@@ -1,0 +1,83 @@
+/* Подключение шрифта из Google Fonts (по желанию) */
+@import url('https://googleapis.com');
+
+/* 1. ФОН СТРАНИЦЫ И ОСНОВНОЙ ШРИФТ */
+body {
+    background: url('forest.jpg') center center fixed;
+    background-size: cover;
+    font-family: 'Cinzel', sans-serif;
+    color: #ffffff;
+    /* Основной цвет текста */
+}
+
+/* 2. ГЛАВНЫЙ КОНТЕЙНЕР (левая и правая колонки) */
+.main {
+    background: rgba(27, 62, 11, 0.75);
+    /* Полупрозрачный тёмный фон */
+    border: 1px solid #756045;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(49, 72, 22, 0.8);
+}
+
+/* Левая часть (информация о льве и пещерах) */
+.col-md-9 {
+    background: none;
+    border-right: none;
+}
+
+/* Правая боковая панель (статистика, достижения, чат) */
+.col-md-3 .panel {
+    background: rgba(27, 62, 11, 0.75);
+    border: 1px solid #756045;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+/* 3. ВЕРХНЯЯ ПАНЕЛЬ НАВИГАЦИИ (Explore, Crossroads и т.д.) */
+.navbar {
+    background: rgba(170, 154, 101, 0.9);
+    border-bottom: 2px solid #4c3b27;
+}
+
+.navbar li a {
+    color: #e0c097 !important;
+}
+
+.navbar li a:hover {
+    background: rgba(138, 115, 86, 0.3) !important;
+    color: #ffffff !important;
+}
+
+/* 4. ЗАГОЛОВКИ И ТАБЛИЦЫ (статы льва, король, прайд) */
+.table {
+    background: rgba(25, 25, 35, 0.8);
+    border: 1px solid #8a7356;
+    border-radius: 8px;
+}
+
+.table th,
+.top {
+    background: #4a3b2c !important;
+    /* Шапки таблиц */
+    color: #ffffff !important;
+}
+
+/* 5. ССЫЛКИ */
+a:link,
+a:visited {
+    color: #f3c683;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* 6. ПЕЩЕРЫ (Caves) И ХОЛМЫ (Mounds) */
+.cave-grid,
+.mound-grid {
+    background: rgba(30, 30, 40, 0.85);
+    border: 1px solid #8a7356;
+    border-radius: 8px;
+    color: #ffffff;
+}
