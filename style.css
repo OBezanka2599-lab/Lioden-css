@@ -2,12 +2,12 @@
 @import url('https://googleapis.com');
 
 /* 1. ОСНОВНОЙ ТЕКСТ И ФОН */
-body {
+body { 
+  background: url('forest.jpg') center center fixed !important;
+  background-size: cover !important;
   font-family: 'Lora', serif;
   color: #f4ece1 !important; /* Тёплый кремово-белый текст */
-  /* 1. ВОЗВРАЩАЕМ ФОН С ЛЕСОМ (вставь сюда свою прямую ссылку на картинку!) */
-  background: url('ТВОЯ_ССЫЛКА_НА_ЛЕС.jpg') center center fixed !important;
-  background-size: cover !important;
+
 }
 
 h1, h2, h3, .top, th {
