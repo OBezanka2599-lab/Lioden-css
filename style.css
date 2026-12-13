@@ -151,3 +151,53 @@ a:hover {
   border: 1px solid #d4af37 !important;
   color: #f4ece1 !important;
 }
+/* 1. ВОЗВРАЩАЕМ ФОН С ЛЕСОМ (вставь сюда свою прямую ссылку на картинку!) */
+body {
+  background: url('forest.jpg') center center fixed !important;
+  background-size: cover !important;
+}
+
+/* 2. ДОКРАШИВАЕМ ОСТАВШИЕСЯ СЕРО-ГОЛУБЫЕ ПЛАШКИ (LV, Stats, Name и пустые строки) */
+.sub, .table .left, .table .right {
+  background: rgba(38, 22, 18, 0.85) !important; /* Тёмно-шоколадный */
+  color: #f3c683 !important;
+  border-color: #5c3a21 !important;
+}
+
+/* 3. ПЕРЕКРАШИВАЕМ НИЖНИЕ КНОПКИ (King Dynasty, Pride Dynasty, Account Settings и др.) */
+.dynasty, .feature, div.feature, .col-md-4 .well {
+  background: rgba(28, 22, 20, 0.9) !important;
+  border: 1px solid #8c271e !important;
+  border-radius: 8px !important;
+}
+
+.feature-footer, .well {
+  background: rgba(45, 20, 16, 0.9) !important;
+  border: 1px solid #6e472b !important;
+  color: #f3c683 !important;
+}
+
+/* 4. УБИРАЕМ БЕЛУЮ ПОЛОСУ УВЕДОМЛЕНИЙ СВЕРХУ */
+.alert-info {
+  background: rgba(30, 24, 22, 0.9) !important;
+  border: 1px solid #8c271e !important;
+  color: #f4ece1 !important;
+}
+
+/* 5. ЧИТАЕМЫЙ ТЕКСТ НА ПОЛОСКАХ ПРОГРЕССА (Hunger, EXP в правой колонке) */
+.progress div {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px #000000 !important;
+}
+
+/* 6. КРАСИВАЯ ЗОЛОТАЯ РАМКА ДЛЯ ПОРТРЕТА КОРОЛЯ И АВАТАРКИ */
+#lion_image img, .comment img, table img {
+  border-radius: 8px;
+}
+
+#lion_image {
+  border: 2px solid #d4af37 !important;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.35);
+}
+
