@@ -340,3 +340,27 @@ input[type="text"]::placeholder, textarea::placeholder {
   border: 1px solid #6b8036 !important;
   border-radius: 6px !important;
 }
+/* 1. ПЕРЕКРАШИВАЕМ ВСЕ ВАРИАНТЫ ПОЛОСОК ПРОГРЕССА (Energy, Hunger, EXP, IMP, Progress) */
+.progress-bar,
+.progress-bar-success,
+.progress-bar-warning,
+.progress-bar-danger,
+.progress-bar-info {
+  background: linear-gradient(90deg, #556b2f 0%, #9ab046 60%, #d4c359 100%) !important;
+  background-color: #8f9e45 !important;
+  box-shadow: none !important;
+}
+
+/* 2. ПЕРЕКРАШИВАЕМ ПОЛЕ ВВОДА КОММЕНТАРИЯ (по точному ID и типу) */
+#comment, input#comment, input[name="comment"], .commentBox input[type="text"] {
+  background: rgba(18, 24, 16, 0.95) !important;
+  background-color: #141a12 !important;
+  border: 1px solid #9ab046 !important;
+  color: #e6eab8 !important;
+}
+
+/* 3. МЕНЯЕМ ВСТРОЕННЫЙ СКРОЛЛБАР В ОКНЕ КОММЕНТАРИЕВ (работает во всех браузерах) */
+#commentBox, .commentBox, div[style*="overflow"] {
+  scrollbar-width: thin !important;
+  scrollbar-color: #9ab046 #121712 !important;
+}
