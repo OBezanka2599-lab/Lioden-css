@@ -268,4 +268,32 @@ div.feature h3, .feature h3 {
   color: #f3c683 !important;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9) !important;
 }
+/* Точные классы для карточек King Dynasty, Pride Dynasty, Achievements, Showcase, Beetle Book */
+.dynasty, div.dynasty, .box-small, .col-md-4 > a > div, .col-md-12 > a > div {
+  background: rgba(34, 20, 17, 0.9) !important;
+  border: 1px solid #8c271e !important;
+  border-radius: 8px !important;
+  color: #f3c683 !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5) !important;
+  transition: 0.25s ease !important;
+}
+
+.dynasty:hover, .box-small:hover, .col-md-4 > a > div:hover, .col-md-12 > a > div:hover {
+  background: rgba(65, 24, 20, 0.95) !important;
+  border-color: #d4af37 !important;
+  transform: translateY(-2px);
+}
+
+/* Нижние кнопки (View Breeding Requests, View Your User Log, Account Settings) */
+.col-md-4 .btn, .col-md-12 .btn, a.btn-default, .btn-default {
+  background: rgba(45, 20, 16, 0.9) !important;
+  border: 1px solid #6e472b !important;
+  color: #f3c683 !important;
+}
+
+.col-md-4 .btn:hover, .col-md-12 .btn:hover, a.btn-default:hover, .btn-default:hover {
+  background: #8c271e !important;
+  border-color: #d4af37 !important;
+  color: #ffffff !important;
+}
 
