@@ -246,4 +246,26 @@ body {
   border-radius: 10px;
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.35);
 }
+/* Закрашиваем карточки (King Dynasty, Achievements, Showcase и др.) и нижние кнопки */
+div.feature, .feature, .col-md-4 > div, .col-md-12 > div.feature {
+  background: rgba(34, 20, 17, 0.9) !important; /* Тёмно-шоколадный с бордовым оттенком */
+  border: 1px solid #8c271e !important; /* Алая рамка в тон наряду льва */
+  border-radius: 8px !important;
+  color: #f3c683 !important; /* Золотой текст */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5) !important;
+  transition: 0.25s ease;
+}
+
+/* Эффект при наведении на эти карточки и кнопки */
+div.feature:hover, .feature:hover, .col-md-4 > div:hover {
+  background: rgba(65, 24, 20, 0.95) !important;
+  border-color: #d4af37 !important; /* Золотая подсветка рамки */
+  transform: translateY(-2px);
+}
+
+/* Делаем золотыми заголовки внутри карточек */
+div.feature h3, .feature h3 {
+  color: #f3c683 !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9) !important;
+}
 
