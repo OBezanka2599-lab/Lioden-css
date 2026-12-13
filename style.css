@@ -202,20 +202,8 @@ a:hover {
   transform: translateY(-2px);
 }
 
-/* Нижние кнопки (View Breeding Requests, View Your User Log, Account Settings) */
-.col-md-4 .btn, .col-md-12 .btn, a.btn-default, .btn-default {
-  background: rgba(45, 20, 16, 0.9) !important;
-  border: 1px solid #6e472b !important;
-  color: #f3c683 !important;
-}
-
-.col-md-4 .btn:hover, .col-md-12 .btn:hover, a.btn-default:hover, .btn-default:hover {
-  background: #8c271e !important;
-  border-color: #d4af37 !important;
-  color: #ffffff !important;
-}
-/* Закрашиваем оставшиеся нижние плашки (View Breeding Requests, User Log, Attack History, Account Settings) */
-a.button, .button, .col-md-4 > a, .col-md-12 > a {
+/* Точные селекторы для 4 нижних плашек (Breeding Requests, User Log, Attack History, Account Settings) */
+.col-md-4 .left, form .left, div.left {
   background: rgba(45, 20, 16, 0.9) !important;
   border: 1px solid #8c271e !important;
   border-radius: 6px !important;
@@ -224,7 +212,7 @@ a.button, .button, .col-md-4 > a, .col-md-12 > a {
   transition: 0.25s ease !important;
 }
 
-a.button:hover, .button:hover, .col-md-4 > a:hover, .col-md-12 > a:hover {
+.col-md-4 .left:hover, form .left:hover, div.left:hover {
   background: #8c271e !important;
   border-color: #d4af37 !important;
   color: #ffffff !important;
