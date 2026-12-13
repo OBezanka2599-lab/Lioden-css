@@ -217,4 +217,21 @@ a:hover {
   border-color: #d4af37 !important;
   color: #ffffff !important;
 }
+/* Закрашиваем 4 нижние плашки по их встроенному цвету и структуре */
+div[style*="92a4a6"], div[style*="146, 164, 166"], 
+.col-md-4 > div:not(.dynasty), .col-md-12 > div:not(.top):not(.panel) {
+  background: rgba(45, 20, 16, 0.9) !important;
+  border: 1px solid #8c271e !important;
+  border-radius: 6px !important;
+  color: #f3c683 !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5) !important;
+  transition: 0.25s ease !important;
+}
+
+div[style*="92a4a6"]:hover, div[style*="146, 164, 166"]:hover,
+.col-md-4 > div:not(.dynasty):hover, .col-md-12 > div:not(.top):not(.panel):hover {
+  background: #8c271e !important;
+  border-color: #d4af37 !important;
+  color: #ffffff !important;
+}
 
