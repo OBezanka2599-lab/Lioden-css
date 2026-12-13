@@ -378,3 +378,24 @@ div[style*="overflow"] {
     scrollbar-width: thin !important;
     scrollbar-color: #9ab046 #121712 !important;
 }
+
+/* Рамка вокруг аватарки игрока (в блоке под Member ID) */
+.table .left img,
+td.left img {
+    border: 2px solid #d4af37 !important;
+    /* Золотая внутренняя рамка */
+    outline: 2px solid #8c271e !important;
+    /* Алая внешняя обводка */
+    outline-offset: 2px;
+    border-radius: 10px !important;
+    /* Скруглённые углы (если хочешь круглую — напиши 50%) */
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.45) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Лёгкий эффект при наведении курсора на аватарку */
+.table .left img:hover,
+td.left img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 22px rgba(212, 175, 55, 0.75) !important;
+}
